@@ -60,8 +60,6 @@ h2{font-size:clamp(38px,5vw,56px);margin-bottom:28px;text-transform:uppercase}
 .staff .p{border-bottom-color:var(--gold)}
 .p h3{font-size:26px;margin:6px 0 4px}.p span{color:var(--muted);font-size:15px}
 .strip{background:#0a0a0a;color:#fff;font-size:15px}.strip .wrap{display:flex;justify-content:space-between;gap:10px 30px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}.strip b{color:var(--gold);font-weight:600;margin-right:8px}
-.spons{border-bottom:1px solid var(--line);padding:26px 0}.spons .wrap{display:flex;justify-content:space-between;gap:16px 30px;flex-wrap:wrap;align-items:center;color:var(--muted);font:700 22px "Barlow Condensed",sans-serif}
-.spons small{font:500 14px Barlow}
 .vids{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}.v{background:var(--surface);text-decoration:none;border-bottom:4px solid var(--line)}
 .v .th{aspect-ratio:16/9;background:linear-gradient(150deg,#1b7f2a,#0a0a0a);position:relative}
 .v .th::after{content:"";position:absolute;left:50%;top:50%;margin:-22px 0 0 -14px;border-top:22px solid transparent;border-bottom:22px solid transparent;border-left:36px solid #fff}
@@ -225,8 +223,6 @@ nav ul a{display:inline-block;transition:transform .2s,opacity .2s}nav ul a:hove
 .v .th{transition:filter .25s}.v:hover .th{filter:brightness(1.25)}
 .v .th::after{animation:playpulse 2s ease-in-out infinite}
 .opt{transition:transform .25s,box-shadow .25s,border-color .25s}.opt:hover{transform:translateY(-8px);box-shadow:0 16px 30px rgba(0,0,0,.18);border-top-color:var(--gold)}
-.spons span{display:inline-block;animation:floaty 4s ease-in-out infinite}
-.spons span:nth-child(2){animation-delay:0.8s}.spons span:nth-child(3){animation-delay:1.2s}.spons span:nth-child(4){animation-delay:1.6s}.spons span:nth-child(5){animation-delay:2.0s}
 .stats b{transition:transform .3s}.stats div:hover b{transform:scale(1.15)}
 h2.rv::after{width:0}h2.in::after{width:56px;transition:width .8s .3s}
 #progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50;pointer-events:none}
@@ -406,17 +402,6 @@ section:has(#gal) .wrap{max-width:1400px}
 .g{aspect-ratio:4/3;min-height:340px}
 .g span{padding:36px 20px 18px;font-size:20px}
 
-/* Official partners: bigger label, smaller logo scrolling right to left */
-.spons small{font:600 26px Barlow,sans-serif;white-space:nowrap}
-.spons .wrap{flex-wrap:nowrap;gap:28px}
-.spons-track{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.spons-move{display:flex;width:max-content;animation:sponsScroll 22s linear infinite}
-.spons-track:hover .spons-move{animation-play-state:paused}
-.spons-grp{display:flex;align-items:center;gap:80px;padding-right:80px;flex:none}
-.spons-grp img{height:64px;width:auto;flex:none;display:block}
-@keyframes sponsScroll{to{transform:translateX(-50%)}}
-@media(max-width:600px){.spons small{font-size:20px}.spons-grp img{height:52px}}
-@media(prefers-reduced-motion:reduce){.spons-move{animation:none}}
 
 /* Footer watermark: "Amosanders FC" + club logo drifting in opposite directions */
 footer{position:relative;overflow:hidden}
