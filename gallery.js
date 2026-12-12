@@ -153,7 +153,7 @@ document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dat
 document.getElementById("close").onclick=()=>dlg.close();
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
 Object.assign(SW,{"Beyond the Pitch":"Zaidi ya Uwanja","Quick links":"Viungo vya haraka","Contact us":"Wasiliana nasi","Always open":"Wazi saa zote","Call us":"Tupigie","Get directions":"Pata maelekezo","Your number one HOME.":"Nyumbani kwako nambari moja.","All rights reserved.":"Haki zote zimehifadhiwa."});
-Object.assign(SW,{"Amosanders FC on Facebook":"Amosanders FC kwenye Facebook","Send via WhatsApp":"Tuma kupitia WhatsApp"});
+Object.assign(SW,{"Amosanders FC on Facebook":"Amosanders FC kwenye Facebook","Amosanders FC on Instagram":"Amosanders FC kwenye Instagram","Amosanders FC on TikTok":"Amosanders FC kwenye TikTok","Send via WhatsApp":"Tuma kupitia WhatsApp"});
 document.querySelectorAll(".yr").forEach(e=>e.textContent=new Date().getFullYear());
 draw();
 try{if(localStorage.getItem("lang")==="sw")setLang("sw")}catch(e){}
