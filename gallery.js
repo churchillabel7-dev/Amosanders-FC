@@ -1,10 +1,14 @@
 // Add photos to images/gallery/ using these file names, or change the list.
 const items=[
 ["images/posters/aca.jpg","Amosanders 3–2 Mwiki Youth FC","Matches"],
+["images/posters/Athi.jpeg","Amosanders FC vs Athi Spot","Matches"],
 ["images/posters/nim.jpeg","Match day","Matches"],
 ["images/posters/nam.jpeg","Match day","Matches"],
 ["images/posters/nama.jpeg","3 Points secured home against Athi Spot","Matches"],
 ["images/posters/neme.jpeg","Match day","Matches"],
+["images/posters/nimi.jpeg","Match day","Matches"],
+["images/posters/nomo.jpeg","Match day","Matches"],
+["images/posters/numu.jpeg","Match day","Matches"],
 ["images/posters/kas.jpg","Despite of 8 men against 11, the team showed great resilience","Matches"],
 ["images/posters/sak.jpg","The boys are ready for the challenge","Matches"],
 ["images/posters/rel.jpg","Boys getting some warm up before the battle","Matches"],
