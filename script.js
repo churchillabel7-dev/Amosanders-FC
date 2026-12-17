@@ -98,7 +98,7 @@ function unbg(im){try{
   const x=cv.getContext("2d");x.drawImage(im,0,0,cw,ch);
   const d=x.getImageData(0,0,cw,ch),a=d.data;
   const px=(i,j)=>{const o=(j*cw+i)*4;return[a[o],a[o+1],a[o+2]]};
-  const dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2]);ss
+  const dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2]);
   const cs=[px(2,2),px(cw-3,2),px(2,ch-3),px(cw-3,ch-3)];
   const bg=[0,1,2].map(k=>cs.reduce((t,c)=>t+c[k],0)/4);
   if(cs.some(c=>dist(c,bg)>40))return;            /* background is not a flat colour: leave the photo alone */
@@ -153,7 +153,7 @@ const SW={"News Â· Academy graduate signs first professional contract":"Habari Â
 const orig=new WeakMap();
 function setLang(l){try{localStorage.setItem("lang",l)}catch(e){}const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentNode.tagName==="SCRIPT")continue;if(!orig.has(n))orig.set(n,n.nodeValue);const o=orig.get(n),k=o.trim();if(SW[k])n.nodeValue=l==="sw"?o.replace(k,SW[k]):o}document.documentElement.lang=l;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l))}
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-const target=new Date("2026-11-21T15:00:00").getTime();
+const target=new Date("2026-12-20T13:00:00").getTime();
 function tick(){const diff=target-Date.now(),t=Math.max(0,diff)/1000;const v={d:Math.floor(t/86400),h:Math.floor(t%86400/3600),m:Math.floor(t%3600/60),s:Math.floor(t%60)};
 for(const k in v){const el=document.getElementById(k),nv=String(v[k]).padStart(2,"0");if(el.textContent!==nv){el.textContent=nv;el.classList.remove("flip");void el.offsetWidth;el.classList.add("flip")}}
 const bd=document.getElementById("badge"),nx=document.querySelector(".next"),sw=document.documentElement.lang==="sw";
